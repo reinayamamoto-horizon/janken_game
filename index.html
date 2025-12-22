@@ -170,11 +170,11 @@
           if (player === 2) computer = 3;
           if (player === 3) computer = 1;
         } else {
-          computer = Math.floor(Math.random() * 3) + 1;
+          computer = Math.floor(Math.random() * 3) + 1;  //Math.floor与えられた数値以下の最大の整数を返す
         }
         if (player === computer) {
           result.innerHTML = `
-            <p>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あいこ</p>
+            <p style='color:green'>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あいこ</p>
             `;
         } else if (
           (player === 1 && computer === 2) ||
@@ -182,11 +182,11 @@
           (player === 3 && computer === 1)
         ) {
           result.innerHTML = `
-            <p>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あなたの勝ち！</p>
+            <p style='color:red'>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あなたの勝ち！</p>
             `;
         } else {
           result.innerHTML = `
-            <p>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あなたの負け！</p>
+            <p style='color:blue'>あなた：${hands[player]} &nbsp;&nbsp; 相手：${hands[computer]} →あなたの負け！</p>
             `;
         }
       }
